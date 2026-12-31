@@ -1,5 +1,8 @@
 # EmberDrift v0.1
 
+> **Alpha.** The mathematics is tested. The visuals and Windows sound capture have
+> not yet been tested on real hardware, so try it before you rely on it at a show.
+
 Offline, audio-reactive **fractal-flame visualizer** for live DJ sets.
 Captures whatever Windows is playing (WASAPI loopback — no virtual cables,
 no drivers, no network), renders a continuously **evolving** flame on your
@@ -154,7 +157,7 @@ startup instead of failing — typo protection for 2 a.m. edits.
 * The **GL and audio-device paths cannot execute in the build sandbox** (no
   GPU/audio hardware there), so first run on real hardware may surface
   driver/format quirks. The code fails loudly with actionable messages;
-  send me the console output and we iterate.
+  please include the console output when you report a problem.
 
 ## Roadmap
 
@@ -171,3 +174,9 @@ startup instead of failing — typo protection for 2 a.m. edits.
 Variation formulas follow Scott Draves & Erik Reckase, *The Fractal Flame
 Algorithm* (the flam3 paper). Implementation is original to this project.
 EmberDrift is a working title — rename at will.
+
+## Licence
+
+**The visuals you make with EmberDrift are yours to use, including at paid shows.** You do not need a commercial licence for that.
+
+Licensed under AGPL-3.0; see [LICENSE](LICENSE). Commercial licences are available from Griswold & Hamilton Technologies LLC.
