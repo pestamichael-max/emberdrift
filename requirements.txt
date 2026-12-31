@@ -1,0 +1,8 @@
+# EmberDrift runtime dependencies. Install once (needs internet for pip);
+# the application itself contains zero network code and runs fully offline.
+numpy>=1.24
+moderngl>=5.8          # OpenGL 3.3 wrapper (rendering)
+glfw>=2.6              # window / monitor / input
+pyaudiowpatch>=0.2.12 ; platform_system == "Windows"   # WASAPI loopback capture
+# Optional: only needed for the P (screenshot) hotkey
+Pillow>=10.0
